@@ -32,8 +32,8 @@ def seminarTalks : Array SeminarTalk := #[
 
   { speaker := { desc := "Alesya Raevskaya" }
     date := Date.fromYearMonthDay 2026 12 04
-    --title := "",
-    --abstract := r#""#
+    title := "From paper to Lean: formalisation of a graph-theoretic proof",
+    abstract := r#"I will talk about my process of formalising a graph-theoretic result from our paper on Distributed Algorithms It does not matter how you define locally checkable labelings presented at DISC2026. I will introduce the main idea of the paper and the role of graph gadgets and colouring in the proof. I will describe how I have approached the proof, and what I have learned from the process. I will also discuss how a Lean blueprint can help connect the written proof with the formalisation and support mathematical understanding."#
     },
 
   { speaker := { desc := "Jan von Plato" }
